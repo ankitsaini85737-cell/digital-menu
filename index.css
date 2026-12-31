@@ -42,108 +42,230 @@ h1, h2, h3, .serif {
   font-family: 'Cormorant Garamond', serif;
 }
 
+
+/* BODY FUEL STATION HEADER */
+
 .hero-header {
-  background: linear-gradient(155deg, var(--wood-deep) 0%, var(--wood-dark) 58%, var(--wood-mid) 100%);
-  color: var(--cream);
-  text-align: center;
-  padding: 50px 20px 45px;
-  position: relative;
-  border-bottom: 4px solid var(--gold);
-  overflow: hidden;
+    position: relative;
+    width: 100%;
+    min-height: 680px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+
+    background-image:
+    url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSVE-oU2y-c4kj26ATRyPJJf6H2VW8DSh987rdfV118w&s=10");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 65px 20px;
+    box-sizing: border-box;
 }
 
-.hero-frame {
-  max-width: 1100px;
-  margin: 0 auto;
-  border: 1px solid var(--border-wood);
-  padding: 35px 25px;
-  position: relative;
-  background: rgba(28, 26, 25, 0.45);
+/* DARK OVERLAY */
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        120deg,
+        rgba(15, 15, 15, 0.92),
+        rgba(40, 10, 10, 0.76),
+        rgba(15, 15, 15, 0.88)
+    );
 }
 
-.hero-frame::before,
-.hero-frame::after {
-  content: "✦";
-  color: var(--gold-light);
-  font-size: 18px;
-  position: absolute;
-  top: -12px;
-  background: var(--wood-dark);
-  padding: 0 10px;
+/* HEADER CONTENT */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 1000px;
+    width: 100%;
+    margin: auto;
 }
 
-.hero-frame::before { left: 20px; }
-.hero-frame::after { right: 20px; }
-
-.logo-badge {
-  width: 90px;
-  height: 90px;
-  margin: 0 auto 15px;
-  border: 2px solid var(--gold);
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--wood-light);
-  box-shadow: 0 0 20px rgba(200, 150, 62, 0.25);
-}
-
-.logo-badge svg {
-  width: 54px;
-  height: 54px;
-  fill: var(--wood-dark);
-}
+/* PURE VEG BADGE */
 
 .pure-veg-tag {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  border: 1px solid var(--gold);
-  color: var(--gold-light);
-  font-size: 11px;
-  letter-spacing: 2.5px;
-  text-transform: uppercase;
-  padding: 5px 14px;
-  border-radius: 30px;
-  margin-bottom: 12px;
-  font-weight: 600;
+    display: inline-block;
+    background: #ffffff;
+    color: black;
+    padding: 11px 24px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
 }
 
-.veg-dot {
-  width: 10px;
-  height: 10px;
-  border: 1.5px solid #4ade80;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+/* LOGO */
+
+.logo-box {
+    margin-bottom: 18px;
 }
 
-.veg-dot::after {
-  content: "";
-  width: 4px;
-  height: 4px;
-  border-radius: 50%;
-  background: #4ade80;
+.logo-box img {
+    width: 125px;
+    height: 125px;
+    object-fit: contain;
+    background: white;
+    border-radius: 50%;
+    padding: 8px;
+    box-shadow: 0 5px 25px rgba(255,255,255,0.2);
 }
+
+/* MAIN HEADING */
 
 .restaurant-title {
-  font-size: clamp(2.4rem, 5vw, 4rem);
-  letter-spacing: 3px;
-  color: var(--wood-light);
-  font-weight: 700;
-  line-height: 1.1;
-  margin-bottom: 8px;
-  text-transform: uppercase;
+    color: #f5d29b;
+    font-size: clamp(38px, 6vw, 76px);
+    font-weight: 900;
+    letter-spacing: 4px;
+    margin: 10px 0;
+    text-transform: uppercase;
+    text-shadow: 2px 4px 12px rgba(0,0,0,0.7);
 }
 
-.restaurant-subtitle {
-  font-size: 14px;
-  letter-spacing: 4px;
-  text-transform: uppercase;
-  color: rgba(249, 234, 208, 0.88);
-  margin-bottom: 18px;
+/* TAGLINE */
+
+.restaurant-tagline {
+    color:  #f5d29b;
+    font-size: clamp(19px, 3vw, 30px);
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin: 15px 0 25px;
 }
 
+/* DESCRIPTION */
+
+.restaurant-description {
+    color: #f5f5f5;
+    font-size: 18px;
+    line-height: 1.9;
+    max-width: 850px;
+    margin: 0 auto 30px;
+    font-weight: 400;
+}
+
+/* SEARCH BAR */
+
+.header-search {
+    display: flex;
+    max-width: 620px;
+    margin: 25px auto;
+    background: white;
+    border-radius: 50px;
+    padding: 7px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.3);
+}
+
+.header-search input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    padding: 15px 20px;
+    font-size: 15px;
+    border-radius: 50px;
+}
+
+.header-search button {
+    border: none;
+    background: black;
+    color: white;
+    font-weight: bold;
+    padding: 14px 28px;
+    border-radius: 40px;
+    cursor: pointer;
+}
+
+/* BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.hero-buttons a {
+    text-decoration: none;
+    padding: 16px 30px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    transition: 0.3s ease;
+}
+
+.menu-btn {
+    background: black;
+    color: white;
+    border: 2px solid #f5d29b;
+}
+
+.order-btn {
+    background: white;
+    color: black;
+    border: 2px solid white;
+}
+
+.hero-buttons a:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .hero-header {
+        min-height: 650px;
+        padding: 45px 15px;
+    }
+
+    .logo-box img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .restaurant-title {
+        letter-spacing: 2px;
+    }
+
+    .restaurant-tagline {
+        letter-spacing: 1px;
+    }
+
+    .restaurant-description {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .header-search input {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    .header-search button {
+        padding: 12px 17px;
+        font-size: 12px;
+    }
+
+    .hero-buttons {
+        gap: 12px;
+    }
+
+    .hero-buttons a {
+        padding: 14px 20px;
+        font-size: 12px;
+    }
+}
 .header-divider {
   display: flex;
   align-items: center;
@@ -735,4 +857,25 @@ h1, h2, h3, .serif {
     font-size: 11px;
     max-width: 90px;
   }
+}
+.hero-content {
+    position: relative;
+    z-index: 10;
+    pointer-events: auto;
+}
+
+.hero-overlay {
+    pointer-events: none;
+}
+
+.header-search {
+    position: relative;
+    z-index: 20;
+}
+
+.header-search button {
+    position: relative;
+    z-index: 21;
+    cursor: pointer;
+    pointer-events: auto;
 }
